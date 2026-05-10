@@ -1,2 +1,1 @@
-﻿Console.WriteLine("Hello, World!");
-ss
+﻿hola bombo

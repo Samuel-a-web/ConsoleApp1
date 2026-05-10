@@ -1,0 +1,6 @@
+a) El símbolo '-' delante de los atributos indica que son privados (visibilidad privada). El símbolo '+' delante de los métodos indica que son públicos (visibilidad pública).
+b) El tipo de dato disponible es bool (booleano) y puede tener dos valores: true o false.
+c) El método ToString() en una clase sirve para devolver una representación en forma de cadena de caracteres del objeto, normalmente con información legible sobre su estado.
+
+Apartado 1.2 - Implementación de la clase Libro
+Se ha añadido la clase Libro en el proyecto con cuatro atributos privados, constructor con cuatro parámetros, propiedades públicas de sólo lectura para cada atributo y el método ToString() que devuelve: "Titulo - Autor (Anyo)".
